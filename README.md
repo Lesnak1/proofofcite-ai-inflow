@@ -91,6 +91,12 @@ Outputs:
 * Never logs IP addresses, cookies, email addresses, or raw URL query parameters.
 * Only strips `utm_source` / `ref` and `Referer` hostname into canonical AI engine IDs (`chatgpt`, `perplexity`, `claude`, etc.).
 
+## Related Free Diagnostics (ProofOfCite)
+
+* [Free `llms.txt` Validator & Checker](https://proofofcite.com/tools/llms-txt-validator) — Live HTTP 200, `text/plain` MIME, soft-200 SPA trap, Markdown spec, raw draft paste, and URL/RPC DNS checks.
+* [Free AI Crawler & Cloudflare WAF 403 Checker](https://proofofcite.com/tools/ai-crawler-checker) — Test `OAI-SearchBot`, `PerplexityBot`, `GPTBot`, `Claude-SearchBot`, `ClaudeBot`, and `Googlebot` against live edge blocks and `robots.txt`.
+* [2026 AI Crawler User-Agent Reference (22 Bots)](https://proofofcite.com/research/ai-crawler-user-agents-2026) — Verified search vs. training crawler list with Cloudflare WAF Skip rule expressions.
+
 ## License
 
 MIT &copy; 2026 [ProofOfCite](https://proofofcite.com)
