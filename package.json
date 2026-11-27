@@ -1,0 +1,56 @@
+{
+  "name": "proofofcite-ai-inflow",
+  "version": "1.0.0",
+  "description": "Zero-dependency 4-layer AI search traffic, bot WAF 403, and cookie-free first-touch ROI attribution toolkit (L1 Index -> L2 Live Read -> L3 Human Click -> L4 Lead).",
+  "type": "module",
+  "license": "MIT",
+  "author": "ProofOfCite <hello@proofofcite.com>",
+  "homepage": "https://proofofcite.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Lesnak1/proofofcite-ai-inflow.git"
+  },
+  "keywords": [
+    "geo",
+    "aeo",
+    "ai-search",
+    "ai-crawlers",
+    "oai-searchbot",
+    "perplexitybot",
+    "attribution",
+    "cloudflare-workers",
+    "vercel-middleware",
+    "nextjs-middleware",
+    "express"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "main": "./src/classifier.js",
+  "types": "./src/classifier.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/classifier.d.ts",
+      "default": "./src/classifier.js"
+    },
+    "./cloudflare": "./adapters/cloudflare-worker.js",
+    "./express": "./adapters/express-middleware.js",
+    "./vercel": "./adapters/vercel-middleware.js",
+    "./nextjs": "./adapters/nextjs-middleware.ts",
+    "./client": "./client/ai-inflow.js"
+  },
+  "bin": {
+    "ai-inflow-report": "./cli/report.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/inflow.test.mjs"
+  },
+  "files": [
+    "src",
+    "adapters",
+    "client",
+    "cli",
+    "LICENSE",
+    "README.md"
+  ]
+}
