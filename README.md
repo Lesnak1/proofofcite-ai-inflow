@@ -96,6 +96,7 @@ Outputs:
 * [Free `llms.txt` Validator & Checker](https://proofofcite.com/tools/llms-txt-validator) — Live HTTP 200, `text/plain` MIME, soft-200 SPA trap, Markdown spec, raw draft paste, and URL/RPC DNS checks.
 * [Free AI Crawler & Cloudflare WAF 403 Checker](https://proofofcite.com/tools/ai-crawler-checker) — Test `OAI-SearchBot`, `PerplexityBot`, `GPTBot`, `Claude-SearchBot`, `ClaudeBot`, and `Googlebot` against live edge blocks and `robots.txt`.
 * [2026 AI Crawler User-Agent Reference (22 Bots)](https://proofofcite.com/research/ai-crawler-user-agents-2026) — Verified search vs. training crawler list with Cloudflare WAF Skip rule expressions.
+* [Passing Google Lighthouse Agentic Browsing 4/4 & `/.well-known/ard.json`](https://proofofcite.com/guides/lighthouse-agentic-browsing-ard-json) — Production fix for `ArdManifest` `entries` root schema errors, CORS headers, and WebMCP.
 
 ## License
 
